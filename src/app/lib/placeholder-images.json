@@ -1,0 +1,28 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-login",
+      "description": "Educational background with students",
+      "imageUrl": "https://picsum.photos/seed/edu1/1200/800",
+      "imageHint": "education students"
+    },
+    {
+      "id": "student-avatar-1",
+      "description": "Student avatar",
+      "imageUrl": "https://picsum.photos/seed/stu1/100/100",
+      "imageHint": "student portrait"
+    },
+    {
+      "id": "student-avatar-2",
+      "description": "Student avatar",
+      "imageUrl": "https://picsum.photos/seed/stu2/100/100",
+      "imageHint": "student portrait"
+    },
+    {
+      "id": "teacher-avatar",
+      "description": "Teacher profile",
+      "imageUrl": "https://picsum.photos/seed/tea1/100/100",
+      "imageHint": "teacher portrait"
+    }
+  ]
+}
